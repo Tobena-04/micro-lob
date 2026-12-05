@@ -1,3 +1,5 @@
+.vscode/
+
 # Prerequisites
 *.d
 
@@ -42,6 +44,7 @@
 [Bb]uild/
 [Bb]uild-*/
 cmake-build-*/
+build/
 
 # CMake generated files
 CMakeFiles/
@@ -66,3 +69,6 @@ vcpkg_installed/
 # test output & cache
 Testing/
 .cache/
+
+.DS_Store
+*.dSYM/
