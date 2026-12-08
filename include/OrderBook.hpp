@@ -18,7 +18,7 @@ class OrderBook {
         //Removes an order by id if it is still resting. Returns false if not found
         bool cancelOrder(uint64_t id);
 
-        bool bestBid(int64_t price, uint32_t& qty) const;
+        bool bestBid(int64_t& price, uint32_t& qty) const;
         bool bestAsk(int64_t& price, uint32_t& qty) const;
 
         size_t bidLevels() const { return bids_.size(); }

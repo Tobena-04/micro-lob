@@ -63,7 +63,7 @@ bool OrderBook::cancelOrder(uint64_t id) {
     return false;
 }
 
-bool OrderBook::bestBid(int64_t price, uint32_t& qty) const {
+bool OrderBook::bestBid(int64_t& price, uint32_t& qty) const {
     if (bids_.empty()) return false;
     auto it = bids_.begin();
     price = it->first;
