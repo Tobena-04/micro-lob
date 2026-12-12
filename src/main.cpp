@@ -58,8 +58,8 @@ int main(int argc, char** argv) {
     std::cout << "Bid levels       : " << book.bidLevels() << "\n";
     std::cout << "Ask levels       : " << book.askLevels() << "\n";
     
-    int64_t bid_p, ask_p;
-    uint32_t bid_q, ask_q;
+    int64_t bid_p = 0, ask_p = 0;
+    uint32_t bid_q = 0, ask_q = 0;
     if (book.bestBid(bid_p, bid_q) && book.bestAsk(ask_p, ask_q)) {
         std::cout << "Best bid         : " << bid_p << " x " << bid_q << "\n";
         std::cout << "Best ask         : " << ask_p << " x " << ask_q << "\n";
