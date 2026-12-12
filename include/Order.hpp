@@ -2,6 +2,8 @@
 #include <cstdint>
 #include <vector>
 
+// Order object that represents order event (buy/sell), an id_number, price point and quantity
+
 enum class Side : uint8_t { Buy, Sell };
 
 struct Order {
