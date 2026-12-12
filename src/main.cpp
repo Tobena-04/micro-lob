@@ -5,7 +5,7 @@
 #include <iostream>
 #include <chrono>
 #include <atomic>
-#include <cstdint>qawzsz
+#include <cstdint>
 #include <string>
 
 int main(int argc, char** argv) {
