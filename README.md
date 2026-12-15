@@ -29,3 +29,21 @@ concurrency model, and performance characteristics of a real trading venue.
 cmake -S . -B build -DCMAKE_BUILD_TYPE=Release
 cmake --build build -j
 ./build/micro_lob 1000000
+```
+
+## Machine Specs
+
+Run performed on Mac M2 Chip yielding the following results averaged over 10 runs:
+
+| Metric | Result (Average) |
+| --- | --- |
+| Orders requested/processed | 1000000 |
+| Trades generated | 777233.00 |
+| Total time (ms) | 145.49 |
+| Thoroughput (o/s) | 6.87544e+06 |
+| Avg latency (ns) | 145.49 |
+| Bid levels | 30.00 |
+| Ask levels | 30.00 |
+| Best bid | 9983.00 x 110.00 |
+| Best ask | 9986.00 x 31.00 |
+| Spread | 3.00 |
