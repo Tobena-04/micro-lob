@@ -37,9 +37,9 @@ Run performed on Mac M2 Chip yielding the following results averaged over 10 run
 
 | Metric | Result (Average) |
 | --- | --- |
-| Orders requested/processed | 1000000 |
-| Trades generated | 777233.00 |
-| Total time (ms) | 145.49 |
+| Orders requested/processed | 1e+6 |
+| Trades generated | 7.77233e+5 |
+| Total time (ms) | 145.49e+2 |
 | Thoroughput (o/s) | 6.87544e+06 |
 | Avg latency (ns) | 145.49 |
 | Bid levels | 30.00 |
